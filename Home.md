@@ -3,10 +3,6 @@ Welcome to the Thesis-Process-Management-Project wiki!
 
 **Full Name:** Ali Adelnia Najafabadi
 
-**Student ID:** 403103206
-
-**National ID:** 0521743427
-
 **Repository Address:** [GitHub Repository](https://github.com/AliAdelnia/Thesis-Process-Management-Project)
 
 ## Project Summary
